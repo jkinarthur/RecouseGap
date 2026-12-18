@@ -1,0 +1,924 @@
+{
+  "seed": 20261218,
+  "n_cases": 8000,
+  "eligibility": "hypothetical rule only",
+  "simulation_not_field_data": true,
+  "policies": [
+    {
+      "name": "fragmented",
+      "entry": false,
+      "portable": false,
+      "owner": false
+    },
+    {
+      "name": "single_entry",
+      "entry": true,
+      "portable": false,
+      "owner": false
+    },
+    {
+      "name": "portable",
+      "entry": true,
+      "portable": true,
+      "owner": false
+    },
+    {
+      "name": "owner",
+      "entry": true,
+      "portable": false,
+      "owner": true
+    },
+    {
+      "name": "owner_plus_portable",
+      "entry": true,
+      "portable": true,
+      "owner": true
+    }
+  ],
+  "scenarios": {
+    "illustrative": {
+      "assumptions": {
+        "name": "illustrative",
+        "missing": 0.12,
+        "response_failure": 0.18,
+        "owner_delay": 2.0,
+        "portable_delay": 0.5,
+        "owner_consumer_cost": 0.35,
+        "adjudication_error": 0.02
+      },
+      "metrics": {
+        "fragmented": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.31833333333333336,
+          "wrong_remedy": 0.0055,
+          "correct_denial": 0.329,
+          "unresolved": 0.674,
+          "constrained_remedy": 0.045,
+          "less_constrained_remedy": 0.5916666666666667,
+          "resource_gap": 0.5466666666666666,
+          "mean_days_all": 7.25672299995909,
+          "mean_cost_all": 4.22674375,
+          "mean_consumer_contacts": 4.775125,
+          "mean_institution_work": 4.775125,
+          "unresolved_reasons": {
+            "deadline": 385,
+            "consumer_budget": 3004,
+            "missing_evidence": 2003
+          }
+        },
+        "single_entry": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.3451666666666667,
+          "wrong_remedy": 0.0055,
+          "correct_denial": 0.364,
+          "unresolved": 0.644875,
+          "constrained_remedy": 0.09833333333333333,
+          "less_constrained_remedy": 0.592,
+          "resource_gap": 0.49366666666666664,
+          "mean_days_all": 6.369050278326307,
+          "mean_cost_all": 3.8242499999999997,
+          "mean_consumer_contacts": 4.091375,
+          "mean_institution_work": 4.091375,
+          "unresolved_reasons": {
+            "deadline": 227,
+            "consumer_budget": 2652,
+            "missing_evidence": 2280
+          }
+        },
+        "portable": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.407,
+          "wrong_remedy": 0.0055,
+          "correct_denial": 0.4365,
+          "unresolved": 0.57925,
+          "constrained_remedy": 0.222,
+          "less_constrained_remedy": 0.592,
+          "resource_gap": 0.37,
+          "mean_days_all": 5.714222123693109,
+          "mean_cost_all": 3.4041687499999997,
+          "mean_consumer_contacts": 4.354625,
+          "mean_institution_work": 5.354625,
+          "unresolved_reasons": {
+            "deadline": 100,
+            "consumer_budget": 1994,
+            "missing_evidence": 2540
+          }
+        },
+        "owner": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.471,
+          "wrong_remedy": 0.0065,
+          "correct_denial": 0.486,
+          "unresolved": 0.517,
+          "constrained_remedy": 0.35,
+          "less_constrained_remedy": 0.592,
+          "resource_gap": 0.242,
+          "mean_days_all": 9.135065304645925,
+          "mean_cost_all": 1.9511999999999998,
+          "mean_consumer_contacts": 1,
+          "mean_institution_work": 5.554875,
+          "unresolved_reasons": {
+            "deadline": 1333,
+            "consumer_budget": 84,
+            "missing_evidence": 2719
+          }
+        },
+        "owner_plus_portable": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.5133333333333333,
+          "wrong_remedy": 0.0065,
+          "correct_denial": 0.527,
+          "unresolved": 0.47475,
+          "constrained_remedy": 0.43466666666666665,
+          "less_constrained_remedy": 0.592,
+          "resource_gap": 0.15733333333333333,
+          "mean_days_all": 8.137287004363774,
+          "mean_cost_all": 2.0396875000000003,
+          "mean_consumer_contacts": 1,
+          "mean_institution_work": 6.69925,
+          "unresolved_reasons": {
+            "deadline": 769,
+            "consumer_budget": 146,
+            "missing_evidence": 2883
+          }
+        }
+      },
+      "paired_combined_vs_portability": {
+        "difference": 0.10633333333333334,
+        "mc_interval_95": [
+          0.09710367098406233,
+          0.11556299568260434
+        ],
+        "note": "Monte Carlo uncertainty conditional on synthetic assumptions; not population inference"
+      }
+    },
+    "records_missing": {
+      "assumptions": {
+        "name": "records_missing",
+        "missing": 0.35,
+        "response_failure": 0.18,
+        "owner_delay": 2.0,
+        "portable_delay": 0.5,
+        "owner_consumer_cost": 0.35,
+        "adjudication_error": 0.02
+      },
+      "metrics": {
+        "fragmented": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.12716666666666668,
+          "wrong_remedy": 0.001,
+          "correct_denial": 0.131,
+          "unresolved": 0.87,
+          "constrained_remedy": 0.019333333333333334,
+          "less_constrained_remedy": 0.235,
+          "resource_gap": 0.21566666666666665,
+          "mean_days_all": 6.699877409764605,
+          "mean_cost_all": 3.9020499999999996,
+          "mean_consumer_contacts": 4.382,
+          "mean_institution_work": 4.382,
+          "unresolved_reasons": {
+            "deadline": 303,
+            "consumer_budget": 2630,
+            "missing_evidence": 4027
+          }
+        },
+        "single_entry": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.13633333333333333,
+          "wrong_remedy": 0.001,
+          "correct_denial": 0.1425,
+          "unresolved": 0.860125,
+          "constrained_remedy": 0.03766666666666667,
+          "less_constrained_remedy": 0.235,
+          "resource_gap": 0.1973333333333333,
+          "mean_days_all": 5.740165677575566,
+          "mean_cost_all": 3.4571562499999997,
+          "mean_consumer_contacts": 3.6505,
+          "mean_institution_work": 3.6505,
+          "unresolved_reasons": {
+            "deadline": 158,
+            "consumer_budget": 2134,
+            "missing_evidence": 4589
+          }
+        },
+        "portable": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.16066666666666668,
+          "wrong_remedy": 0.001,
+          "correct_denial": 0.17,
+          "unresolved": 0.834625,
+          "constrained_remedy": 0.08633333333333333,
+          "less_constrained_remedy": 0.235,
+          "resource_gap": 0.14866666666666667,
+          "mean_days_all": 5.12790858786375,
+          "mean_cost_all": 3.0543125,
+          "mean_consumer_contacts": 3.837875,
+          "mean_institution_work": 4.837875,
+          "unresolved_reasons": {
+            "deadline": 72,
+            "consumer_budget": 1538,
+            "missing_evidence": 5067
+          }
+        },
+        "owner": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.186,
+          "wrong_remedy": 0.001,
+          "correct_denial": 0.1915,
+          "unresolved": 0.809625,
+          "constrained_remedy": 0.137,
+          "less_constrained_remedy": 0.235,
+          "resource_gap": 0.09799999999999998,
+          "mean_days_all": 8.342993674783273,
+          "mean_cost_all": 1.79585625,
+          "mean_consumer_contacts": 1,
+          "mean_institution_work": 4.983625,
+          "unresolved_reasons": {
+            "deadline": 969,
+            "consumer_budget": 67,
+            "missing_evidence": 5441
+          }
+        },
+        "owner_plus_portable": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.20133333333333334,
+          "wrong_remedy": 0.001,
+          "correct_denial": 0.211,
+          "unresolved": 0.79325,
+          "constrained_remedy": 0.16766666666666666,
+          "less_constrained_remedy": 0.235,
+          "resource_gap": 0.06733333333333333,
+          "mean_days_all": 7.443956863436769,
+          "mean_cost_all": 1.8861687500000004,
+          "mean_consumer_contacts": 1,
+          "mean_institution_work": 6.078625,
+          "unresolved_reasons": {
+            "deadline": 541,
+            "consumer_budget": 105,
+            "missing_evidence": 5700
+          }
+        }
+      },
+      "paired_combined_vs_portability": {
+        "difference": 0.04066666666666666,
+        "mc_interval_95": [
+          0.034840171693997675,
+          0.04649316163933565
+        ],
+        "note": "Monte Carlo uncertainty conditional on synthetic assumptions; not population inference"
+      }
+    },
+    "owner_congested": {
+      "assumptions": {
+        "name": "owner_congested",
+        "missing": 0.12,
+        "response_failure": 0.18,
+        "owner_delay": 16.0,
+        "portable_delay": 0.5,
+        "owner_consumer_cost": 0.35,
+        "adjudication_error": 0.02
+      },
+      "metrics": {
+        "fragmented": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.31833333333333336,
+          "wrong_remedy": 0.0055,
+          "correct_denial": 0.329,
+          "unresolved": 0.674,
+          "constrained_remedy": 0.045,
+          "less_constrained_remedy": 0.5916666666666667,
+          "resource_gap": 0.5466666666666666,
+          "mean_days_all": 7.25672299995909,
+          "mean_cost_all": 4.22674375,
+          "mean_consumer_contacts": 4.775125,
+          "mean_institution_work": 4.775125,
+          "unresolved_reasons": {
+            "deadline": 385,
+            "consumer_budget": 3004,
+            "missing_evidence": 2003
+          }
+        },
+        "single_entry": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.3451666666666667,
+          "wrong_remedy": 0.0055,
+          "correct_denial": 0.364,
+          "unresolved": 0.644875,
+          "constrained_remedy": 0.09833333333333333,
+          "less_constrained_remedy": 0.592,
+          "resource_gap": 0.49366666666666664,
+          "mean_days_all": 6.369050278326307,
+          "mean_cost_all": 3.8242499999999997,
+          "mean_consumer_contacts": 4.091375,
+          "mean_institution_work": 4.091375,
+          "unresolved_reasons": {
+            "deadline": 227,
+            "consumer_budget": 2652,
+            "missing_evidence": 2280
+          }
+        },
+        "portable": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.407,
+          "wrong_remedy": 0.0055,
+          "correct_denial": 0.4365,
+          "unresolved": 0.57925,
+          "constrained_remedy": 0.222,
+          "less_constrained_remedy": 0.592,
+          "resource_gap": 0.37,
+          "mean_days_all": 5.714222123693109,
+          "mean_cost_all": 3.4041687499999997,
+          "mean_consumer_contacts": 4.354625,
+          "mean_institution_work": 5.354625,
+          "unresolved_reasons": {
+            "deadline": 100,
+            "consumer_budget": 1994,
+            "missing_evidence": 2540
+          }
+        },
+        "owner": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.17733333333333334,
+          "wrong_remedy": 0.0035,
+          "correct_denial": 0.183,
+          "unresolved": 0.818375,
+          "constrained_remedy": 0.0003333333333333333,
+          "less_constrained_remedy": 0.35433333333333333,
+          "resource_gap": 0.354,
+          "mean_days_all": 11.235245672206245,
+          "mean_cost_all": 1.12395625,
+          "mean_consumer_contacts": 1,
+          "mean_institution_work": 3.012625,
+          "unresolved_reasons": {
+            "deadline": 5445,
+            "consumer_budget": 0,
+            "missing_evidence": 1102
+          }
+        },
+        "owner_plus_portable": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.19916666666666666,
+          "wrong_remedy": 0.004,
+          "correct_denial": 0.2075,
+          "unresolved": 0.79575,
+          "constrained_remedy": 0.0013333333333333333,
+          "less_constrained_remedy": 0.397,
+          "resource_gap": 0.39566666666666667,
+          "mean_days_all": 10.903870927550917,
+          "mean_cost_all": 1.1907562500000002,
+          "mean_consumer_contacts": 1,
+          "mean_institution_work": 3.623625,
+          "unresolved_reasons": {
+            "deadline": 5170,
+            "consumer_budget": 0,
+            "missing_evidence": 1196
+          }
+        }
+      },
+      "paired_combined_vs_portability": {
+        "difference": -0.20783333333333334,
+        "mc_interval_95": [
+          -0.21811164360424617,
+          -0.1975550230624205
+        ],
+        "note": "Monte Carlo uncertainty conditional on synthetic assumptions; not population inference"
+      }
+    },
+    "portable_consent_delay": {
+      "assumptions": {
+        "name": "portable_consent_delay",
+        "missing": 0.12,
+        "response_failure": 0.18,
+        "owner_delay": 2.0,
+        "portable_delay": 6.0,
+        "owner_consumer_cost": 0.35,
+        "adjudication_error": 0.02
+      },
+      "metrics": {
+        "fragmented": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.31833333333333336,
+          "wrong_remedy": 0.0055,
+          "correct_denial": 0.329,
+          "unresolved": 0.674,
+          "constrained_remedy": 0.045,
+          "less_constrained_remedy": 0.5916666666666667,
+          "resource_gap": 0.5466666666666666,
+          "mean_days_all": 7.25672299995909,
+          "mean_cost_all": 4.22674375,
+          "mean_consumer_contacts": 4.775125,
+          "mean_institution_work": 4.775125,
+          "unresolved_reasons": {
+            "deadline": 385,
+            "consumer_budget": 3004,
+            "missing_evidence": 2003
+          }
+        },
+        "single_entry": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.3451666666666667,
+          "wrong_remedy": 0.0055,
+          "correct_denial": 0.364,
+          "unresolved": 0.644875,
+          "constrained_remedy": 0.09833333333333333,
+          "less_constrained_remedy": 0.592,
+          "resource_gap": 0.49366666666666664,
+          "mean_days_all": 6.369050278326307,
+          "mean_cost_all": 3.8242499999999997,
+          "mean_consumer_contacts": 4.091375,
+          "mean_institution_work": 4.091375,
+          "unresolved_reasons": {
+            "deadline": 227,
+            "consumer_budget": 2652,
+            "missing_evidence": 2280
+          }
+        },
+        "portable": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.3355,
+          "wrong_remedy": 0.0055,
+          "correct_denial": 0.3585,
+          "unresolved": 0.653125,
+          "constrained_remedy": 0.079,
+          "less_constrained_remedy": 0.592,
+          "resource_gap": 0.513,
+          "mean_days_all": 10.535632848353163,
+          "mean_cost_all": 3.04210625,
+          "mean_consumer_contacts": 3.89825,
+          "mean_institution_work": 4.89825,
+          "unresolved_reasons": {
+            "deadline": 2122,
+            "consumer_budget": 974,
+            "missing_evidence": 2129
+          }
+        },
+        "owner": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.471,
+          "wrong_remedy": 0.0065,
+          "correct_denial": 0.486,
+          "unresolved": 0.517,
+          "constrained_remedy": 0.35,
+          "less_constrained_remedy": 0.592,
+          "resource_gap": 0.242,
+          "mean_days_all": 9.135065304645925,
+          "mean_cost_all": 1.9511999999999998,
+          "mean_consumer_contacts": 1,
+          "mean_institution_work": 5.554875,
+          "unresolved_reasons": {
+            "deadline": 1333,
+            "consumer_budget": 84,
+            "missing_evidence": 2719
+          }
+        },
+        "owner_plus_portable": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.3298333333333333,
+          "wrong_remedy": 0.005,
+          "correct_denial": 0.344,
+          "unresolved": 0.66125,
+          "constrained_remedy": 0.06833333333333333,
+          "less_constrained_remedy": 0.5913333333333334,
+          "resource_gap": 0.523,
+          "mean_days_all": 11.622210098587551,
+          "mean_cost_all": 1.6915687500000003,
+          "mean_consumer_contacts": 1,
+          "mean_institution_work": 5.559375,
+          "unresolved_reasons": {
+            "deadline": 3291,
+            "consumer_budget": 17,
+            "missing_evidence": 1982
+          }
+        }
+      },
+      "paired_combined_vs_portability": {
+        "difference": -0.005666666666666667,
+        "mc_interval_95": [
+          -0.010972876830582453,
+          -0.0003604565027508812
+        ],
+        "note": "Monte Carlo uncertainty conditional on synthetic assumptions; not population inference"
+      }
+    },
+    "owner_high_cost": {
+      "assumptions": {
+        "name": "owner_high_cost",
+        "missing": 0.12,
+        "response_failure": 0.18,
+        "owner_delay": 2.0,
+        "portable_delay": 0.5,
+        "owner_consumer_cost": 1.5,
+        "adjudication_error": 0.02
+      },
+      "metrics": {
+        "fragmented": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.31833333333333336,
+          "wrong_remedy": 0.0055,
+          "correct_denial": 0.329,
+          "unresolved": 0.674,
+          "constrained_remedy": 0.045,
+          "less_constrained_remedy": 0.5916666666666667,
+          "resource_gap": 0.5466666666666666,
+          "mean_days_all": 7.25672299995909,
+          "mean_cost_all": 4.22674375,
+          "mean_consumer_contacts": 4.775125,
+          "mean_institution_work": 4.775125,
+          "unresolved_reasons": {
+            "deadline": 385,
+            "consumer_budget": 3004,
+            "missing_evidence": 2003
+          }
+        },
+        "single_entry": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.3451666666666667,
+          "wrong_remedy": 0.0055,
+          "correct_denial": 0.364,
+          "unresolved": 0.644875,
+          "constrained_remedy": 0.09833333333333333,
+          "less_constrained_remedy": 0.592,
+          "resource_gap": 0.49366666666666664,
+          "mean_days_all": 6.369050278326307,
+          "mean_cost_all": 3.8242499999999997,
+          "mean_consumer_contacts": 4.091375,
+          "mean_institution_work": 4.091375,
+          "unresolved_reasons": {
+            "deadline": 227,
+            "consumer_budget": 2652,
+            "missing_evidence": 2280
+          }
+        },
+        "portable": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.407,
+          "wrong_remedy": 0.0055,
+          "correct_denial": 0.4365,
+          "unresolved": 0.57925,
+          "constrained_remedy": 0.222,
+          "less_constrained_remedy": 0.592,
+          "resource_gap": 0.37,
+          "mean_days_all": 5.714222123693109,
+          "mean_cost_all": 3.4041687499999997,
+          "mean_consumer_contacts": 4.354625,
+          "mean_institution_work": 5.354625,
+          "unresolved_reasons": {
+            "deadline": 100,
+            "consumer_budget": 1994,
+            "missing_evidence": 2540
+          }
+        },
+        "owner": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.29533333333333334,
+          "wrong_remedy": 0.005,
+          "correct_denial": 0.306,
+          "unresolved": 0.697125,
+          "constrained_remedy": 0.0023333333333333335,
+          "less_constrained_remedy": 0.5883333333333334,
+          "resource_gap": 0.5860000000000001,
+          "mean_days_all": 7.602210912749768,
+          "mean_cost_all": 4.381525,
+          "mean_consumer_contacts": 1,
+          "mean_institution_work": 4.681,
+          "unresolved_reasons": {
+            "deadline": 419,
+            "consumer_budget": 3268,
+            "missing_evidence": 1890
+          }
+        },
+        "owner_plus_portable": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.2946666666666667,
+          "wrong_remedy": 0.005,
+          "correct_denial": 0.305,
+          "unresolved": 0.697875,
+          "constrained_remedy": 0.0,
+          "less_constrained_remedy": 0.5893333333333334,
+          "resource_gap": 0.5893333333333334,
+          "mean_days_all": 6.7438809928138035,
+          "mean_cost_all": 4.40831875,
+          "mean_consumer_contacts": 1,
+          "mean_institution_work": 5.644125,
+          "unresolved_reasons": {
+            "deadline": 171,
+            "consumer_budget": 3541,
+            "missing_evidence": 1871
+          }
+        }
+      },
+      "paired_combined_vs_portability": {
+        "difference": -0.11233333333333333,
+        "mc_interval_95": [
+          -0.12032423744541342,
+          -0.10434242922125324
+        ],
+        "note": "Monte Carlo uncertainty conditional on synthetic assumptions; not population inference"
+      }
+    },
+    "high_institution_failure": {
+      "assumptions": {
+        "name": "high_institution_failure",
+        "missing": 0.12,
+        "response_failure": 0.4,
+        "owner_delay": 2.0,
+        "portable_delay": 0.5,
+        "owner_consumer_cost": 0.35,
+        "adjudication_error": 0.02
+      },
+      "metrics": {
+        "fragmented": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.19533333333333333,
+          "wrong_remedy": 0.0045,
+          "correct_denial": 0.212,
+          "unresolved": 0.797375,
+          "constrained_remedy": 0.018666666666666668,
+          "less_constrained_remedy": 0.372,
+          "resource_gap": 0.35333333333333333,
+          "mean_days_all": 7.200407841204744,
+          "mean_cost_all": 4.1861875,
+          "mean_consumer_contacts": 4.670125,
+          "mean_institution_work": 4.670125,
+          "unresolved_reasons": {
+            "deadline": 371,
+            "consumer_budget": 2859,
+            "missing_evidence": 3149
+          }
+        },
+        "single_entry": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.20616666666666666,
+          "wrong_remedy": 0.0045,
+          "correct_denial": 0.225,
+          "unresolved": 0.785875,
+          "constrained_remedy": 0.039,
+          "less_constrained_remedy": 0.37333333333333335,
+          "resource_gap": 0.33433333333333337,
+          "mean_days_all": 6.281216767469582,
+          "mean_cost_all": 3.7635249999999996,
+          "mean_consumer_contacts": 3.958875,
+          "mean_institution_work": 3.958875,
+          "unresolved_reasons": {
+            "deadline": 258,
+            "consumer_budget": 2475,
+            "missing_evidence": 3554
+          }
+        },
+        "portable": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.23933333333333334,
+          "wrong_remedy": 0.0045,
+          "correct_denial": 0.2635,
+          "unresolved": 0.750875,
+          "constrained_remedy": 0.10533333333333333,
+          "less_constrained_remedy": 0.37333333333333335,
+          "resource_gap": 0.268,
+          "mean_days_all": 5.605467481787969,
+          "mean_cost_all": 3.3322749999999997,
+          "mean_consumer_contacts": 4.199375,
+          "mean_institution_work": 5.199375,
+          "unresolved_reasons": {
+            "deadline": 136,
+            "consumer_budget": 1937,
+            "missing_evidence": 3934
+          }
+        },
+        "owner": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.2783333333333333,
+          "wrong_remedy": 0.0055,
+          "correct_denial": 0.294,
+          "unresolved": 0.712625,
+          "constrained_remedy": 0.18333333333333332,
+          "less_constrained_remedy": 0.37333333333333335,
+          "resource_gap": 0.19000000000000003,
+          "mean_days_all": 9.017212271575657,
+          "mean_cost_all": 1.92825625,
+          "mean_consumer_contacts": 1,
+          "mean_institution_work": 5.37525,
+          "unresolved_reasons": {
+            "deadline": 1364,
+            "consumer_budget": 120,
+            "missing_evidence": 4217
+          }
+        },
+        "owner_plus_portable": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.312,
+          "wrong_remedy": 0.0055,
+          "correct_denial": 0.3265,
+          "unresolved": 0.678625,
+          "constrained_remedy": 0.25066666666666665,
+          "less_constrained_remedy": 0.37333333333333335,
+          "resource_gap": 0.1226666666666667,
+          "mean_days_all": 8.024444860295597,
+          "mean_cost_all": 2.0200875000000003,
+          "mean_consumer_contacts": 1,
+          "mean_institution_work": 6.52675,
+          "unresolved_reasons": {
+            "deadline": 805,
+            "consumer_budget": 181,
+            "missing_evidence": 4443
+          }
+        }
+      },
+      "paired_combined_vs_portability": {
+        "difference": 0.07266666666666667,
+        "mc_interval_95": [
+          0.06518603755875582,
+          0.08014729577457752
+        ],
+        "note": "Monte Carlo uncertainty conditional on synthetic assumptions; not population inference"
+      }
+    },
+    "low_friction": {
+      "assumptions": {
+        "name": "low_friction",
+        "missing": 0.02,
+        "response_failure": 0.02,
+        "owner_delay": 0.5,
+        "portable_delay": 0.1,
+        "owner_consumer_cost": 0.35,
+        "adjudication_error": 0.02
+      },
+      "metrics": {
+        "fragmented": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.5098333333333334,
+          "wrong_remedy": 0.009,
+          "correct_denial": 0.5075,
+          "unresolved": 0.482,
+          "constrained_remedy": 0.101,
+          "less_constrained_remedy": 0.9186666666666666,
+          "resource_gap": 0.8176666666666667,
+          "mean_days_all": 7.18652133154912,
+          "mean_cost_all": 4.2015625,
+          "mean_consumer_contacts": 4.86175,
+          "mean_institution_work": 4.86175,
+          "unresolved_reasons": {
+            "deadline": 393,
+            "consumer_budget": 3138,
+            "missing_evidence": 325
+          }
+        },
+        "single_entry": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.5821666666666667,
+          "wrong_remedy": 0.0095,
+          "correct_denial": 0.5815,
+          "unresolved": 0.408,
+          "constrained_remedy": 0.24566666666666667,
+          "less_constrained_remedy": 0.9186666666666666,
+          "resource_gap": 0.6729999999999999,
+          "mean_days_all": 6.342967493339087,
+          "mean_cost_all": 3.8275437499999994,
+          "mean_consumer_contacts": 4.228125,
+          "mean_institution_work": 4.228125,
+          "unresolved_reasons": {
+            "deadline": 183,
+            "consumer_budget": 2704,
+            "missing_evidence": 377
+          }
+        },
+        "portable": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.6813333333333333,
+          "wrong_remedy": 0.01,
+          "correct_denial": 0.6945,
+          "unresolved": 0.303625,
+          "constrained_remedy": 0.444,
+          "less_constrained_remedy": 0.9186666666666666,
+          "resource_gap": 0.4746666666666666,
+          "mean_days_all": 5.321705506630363,
+          "mean_cost_all": 3.4289312499999998,
+          "mean_consumer_contacts": 4.49725,
+          "mean_institution_work": 5.49725,
+          "unresolved_reasons": {
+            "deadline": 20,
+            "consumer_budget": 1990,
+            "missing_evidence": 419
+          }
+        },
+        "owner": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.8535,
+          "wrong_remedy": 0.0135,
+          "correct_denial": 0.8555,
+          "unresolved": 0.1295,
+          "constrained_remedy": 0.7883333333333333,
+          "less_constrained_remedy": 0.9186666666666666,
+          "resource_gap": 0.1303333333333333,
+          "mean_days_all": 7.826295424564615,
+          "mean_cost_all": 1.9881749999999998,
+          "mean_consumer_contacts": 1,
+          "mean_institution_work": 5.8895,
+          "unresolved_reasons": {
+            "deadline": 530,
+            "consumer_budget": 26,
+            "missing_evidence": 480
+          }
+        },
+        "owner_plus_portable": {
+          "n": 8000,
+          "eligible": 6000,
+          "ineligible": 2000,
+          "remedy_eligible": 0.8973333333333333,
+          "wrong_remedy": 0.0145,
+          "correct_denial": 0.9005,
+          "unresolved": 0.085,
+          "constrained_remedy": 0.876,
+          "less_constrained_remedy": 0.9186666666666666,
+          "resource_gap": 0.04266666666666663,
+          "mean_days_all": 6.362417789131095,
+          "mean_cost_all": 2.0559312500000004,
+          "mean_consumer_contacts": 1,
+          "mean_institution_work": 6.968375,
+          "unresolved_reasons": {
+            "deadline": 90,
+            "consumer_budget": 93,
+            "missing_evidence": 497
+          }
+        }
+      },
+      "paired_combined_vs_portability": {
+        "difference": 0.216,
+        "mc_interval_95": [
+          0.2054236718529034,
+          0.2265763281470966
+        ],
+        "note": "Monte Carlo uncertainty conditional on synthetic assumptions; not population inference"
+      }
+    }
+  },
+  "n_runs": 280000,
+  "runtime_seconds": 1.5446798070000227
+}
